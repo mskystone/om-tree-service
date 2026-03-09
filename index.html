@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OM Tree Service — Houston, TX | Tree Removal & Trimming</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--green:#2d6a2d;--lime:#5a9e2f;--dark:#1a1a1a;--cream:#f7f5f0;--orange:#e8a020;}
+body{font-family:'Open Sans',sans-serif;background:#fff;color:var(--dark);}
+.demo-banner{background:var(--orange);color:#000;text-align:center;padding:11px 20px;font-size:13px;font-weight:700;letter-spacing:.06em;}
+.demo-banner a{color:#000;text-decoration:underline;}
+nav{background:var(--dark);padding:18px 48px;display:flex;justify-content:space-between;align-items:center;}
+.logo{font-family:'Oswald',sans-serif;font-size:28px;letter-spacing:.12em;color:#fff;text-transform:uppercase;}
+.logo span{color:var(--lime);}
+.nav-links a{color:#aaa;text-decoration:none;margin-left:28px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;font-family:'Oswald',sans-serif;}
+.hero{background:linear-gradient(160deg,#0d1a0d 0%,#1a2e1a 50%,#0d1a0d 100%);padding:100px 48px 90px;text-align:center;position:relative;}
+.hero-badge{display:inline-block;background:var(--orange);color:#000;padding:6px 16px;font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:600;margin-bottom:24px;}
+.hero h1{font-family:'Oswald',sans-serif;font-size:76px;line-height:.95;letter-spacing:.05em;color:#fff;text-transform:uppercase;margin-bottom:20px;}
+.hero h1 span{color:var(--lime);}
+.hero-sub{font-size:16px;color:#aaa;max-width:560px;margin:0 auto 40px;line-height:1.7;}
+.hero-phone{font-family:'Oswald',sans-serif;font-size:32px;color:var(--lime);letter-spacing:.05em;margin-bottom:32px;}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-green{background:var(--lime);color:#fff;padding:14px 36px;text-decoration:none;font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.08em;text-transform:uppercase;}
+.btn-orange{background:var(--orange);color:#000;padding:14px 36px;text-decoration:none;font-family:'Oswald',sans-serif;font-size:18px;letter-spacing:.08em;text-transform:uppercase;}
+.badges{background:var(--green);padding:24px 48px;}
+.badges-inner{max-width:900px;margin:0 auto;display:flex;justify-content:center;gap:48px;flex-wrap:wrap;}
+.badge{text-align:center;color:#fff;}
+.badge-num{font-family:'Oswald',sans-serif;font-size:36px;color:var(--lime);}
+.badge-label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#bbb;margin-top:2px;}
+.divider{width:48px;height:3px;background:var(--lime);margin:0 auto 16px;}
+section{padding:80px 48px;}
+.section-title{font-family:'Oswald',sans-serif;font-size:52px;letter-spacing:.06em;text-align:center;color:var(--dark);text-transform:uppercase;margin-bottom:8px;}
+.section-title span{color:var(--lime);}
+.section-sub{text-align:center;font-size:12px;letter-spacing:.15em;color:#999;text-transform:uppercase;margin-bottom:52px;}
+.services{background:var(--cream);}
+.services-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;}
+.service-card{background:#fff;padding:28px 20px;text-align:center;border-top:3px solid var(--lime);}
+.service-icon{font-size:36px;margin-bottom:14px;}
+.service-card h3{font-family:'Oswald',sans-serif;font-size:20px;letter-spacing:.06em;color:var(--dark);text-transform:uppercase;margin-bottom:8px;}
+.service-card p{font-size:13px;color:#777;line-height:1.6;}
+.why{background:#fff;}
+.why-grid{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;}
+.why-card{border-left:3px solid var(--lime);padding:20px 24px;}
+.why-card h3{font-family:'Oswald',sans-serif;font-size:18px;color:var(--green);margin-bottom:8px;text-transform:uppercase;}
+.why-card p{font-size:13px;color:#777;line-height:1.6;}
+.reviews{background:var(--dark);}
+.reviews .section-title{color:#fff;}
+.reviews-grid{max-width:960px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;}
+.review{background:#1e1e1e;padding:28px;border-top:3px solid var(--lime);}
+.stars{color:var(--orange);font-size:14px;margin-bottom:10px;}
+.review p{font-size:14px;color:#ccc;line-height:1.7;font-style:italic;margin-bottom:12px;}
+.reviewer{font-size:11px;color:var(--lime);letter-spacing:.1em;text-transform:uppercase;}
+.contact{background:var(--green);}
+.contact-inner{max-width:700px;margin:0 auto;text-align:center;}
+.contact .section-title{color:#fff;}
+.contact-grid{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin:32px 0;}
+.contact-item h4{font-family:'Oswald',sans-serif;font-size:14px;letter-spacing:.12em;color:var(--lime);margin-bottom:6px;text-transform:uppercase;}
+.contact-item p,.contact-item a{font-size:14px;color:#ccc;text-decoration:none;line-height:1.6;}
+.call-btn{display:inline-block;background:var(--orange);color:#000;padding:16px 56px;font-family:'Oswald',sans-serif;font-size:24px;letter-spacing:.1em;text-decoration:none;margin-top:16px;text-transform:uppercase;}
+footer{background:#0d0d0d;text-align:center;padding:24px;font-size:12px;color:#555;}
+</style>
+</head>
+<body>
+<div class="demo-banner">WEBSITE PREVIEW — Contact <a href="mailto:morgan@skystonedigital.com">morgan@skystonedigital.com</a> to claim this site</div>
+<nav>
+  <div class="logo">OM <span>TREE SERVICE</span></div>
+  <div class="nav-links">
+    <a href="#">Services</a><a href="#">About</a><a href="#">Reviews</a><a href="#">Contact</a>
+  </div>
+</nav>
+<div class="hero">
+  <div class="hero-badge">🌳 Insured & Bonded · Houston TX · 24/7 Emergency Service</div>
+  <h1>HOUSTON'S<br><span>TRUSTED</span><br>TREE EXPERTS</h1>
+  <p class="hero-sub">Tree removal, trimming, stump grinding, and emergency storm cleanup. Family-owned, fully insured, available around the clock.</p>
+  <div class="hero-phone">(832) 873-3766</div>
+  <div class="hero-btns">
+    <a href="#" class="btn-green">Get Free Estimate</a>
+    <a href="#" class="btn-orange">Emergency Service</a>
+  </div>
+</div>
+<div class="badges">
+  <div class="badges-inner">
+    <div class="badge"><div class="badge-num">24/7</div><div class="badge-label">Emergency Available</div></div>
+    <div class="badge"><div class="badge-num">100%</div><div class="badge-label">Insured & Bonded</div></div>
+    <div class="badge"><div class="badge-num">Free</div><div class="badge-label">Estimates</div></div>
+    <div class="badge"><div class="badge-num">HTX</div><div class="badge-label">Locally Owned</div></div>
+  </div>
+</div>
+<section class="services">
+  <div class="section-title">OUR <span>SERVICES</span></div>
+  <div class="divider"></div>
+  <p class="section-sub">Every tree. Every job. Done right.</p>
+  <div class="services-grid">
+    <div class="service-card"><div class="service-icon">🌳</div><h3>Tree Removal</h3><p>Safe, efficient removal of trees of any size. Debris hauled away clean.</p></div>
+    <div class="service-card"><div class="service-icon">✂️</div><h3>Tree Trimming</h3><p>Shape, thin, and maintain your trees for health and curb appeal.</p></div>
+    <div class="service-card"><div class="service-icon">🏠</div><h3>Roof Clearance</h3><p>Remove overhanging limbs before they become a problem for your roof.</p></div>
+    <div class="service-card"><div class="service-icon">⛈️</div><h3>Storm Cleanup</h3><p>Fast response after Houston storms. Hazardous limbs and downed trees cleared.</p></div>
+    <div class="service-card"><div class="service-icon">🪵</div><h3>Stump Grinding</h3><p>Full stump removal below grade — no tripping hazards, no eyesores left behind.</p></div>
+    <div class="service-card"><div class="service-icon">🚛</div><h3>Debris Hauling</h3><p>We clean up everything. Your yard is left as good as we found it — or better.</p></div>
+  </div>
+</section>
+<section class="why">
+  <div class="section-title">WHY <span>OM?</span></div>
+  <div class="divider"></div>
+  <p class="section-sub">Family-owned · Houston-focused · Always available</p>
+  <div class="why-grid">
+    <div class="why-card"><h3>24/7 Emergency</h3><p>Storm didn't wait for business hours — neither do we. Call any time, day or night.</p></div>
+    <div class="why-card"><h3>Fully Insured</h3><p>Your property is protected. We carry full liability insurance on every job.</p></div>
+    <div class="why-card"><h3>Free Estimates</h3><p>No pressure, no hidden fees. We come out, assess, and give you a straight quote.</p></div>
+    <div class="why-card"><h3>Local & Invested</h3><p>We live and work in Houston. Your neighborhood is ours too.</p></div>
+  </div>
+</section>
+<section class="reviews">
+  <div class="section-title">WHAT CUSTOMERS <span>SAY</span></div>
+  <div class="divider"></div>
+  <p class="section-sub">Real Houston homeowners</p>
+  <div class="reviews-grid">
+    <div class="review"><div class="stars">★★★★★</div><p>"Huge tree came down in my backyard after the storm. OM was out the next morning and had everything cleaned up by noon. Incredible crew."</p><div class="reviewer">— Robert H., Cypress</div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Best price I got out of 4 estimates. Showed up on time, cut everything perfectly, and left the yard spotless. Highly recommend."</p><div class="reviewer">— Sandra M., Houston</div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>"Called at 9pm after a limb hit my fence. They came out within the hour. Cannot say enough good things about this company."</p><div class="reviewer">— Kevin T., Spring Branch</div></div>
+  </div>
+</section>
+<section class="contact">
+  <div class="contact-inner">
+    <div class="section-title">GET YOUR <span>FREE ESTIMATE</span></div>
+    <div class="divider"></div>
+    <p style="color:#ccc;font-size:14px;margin-top:12px;">Available 24/7 for emergencies · Serving Houston & surrounding areas</p>
+    <div class="contact-grid">
+      <div class="contact-item"><h4>Call / Text</h4><p><a href="tel:8328733766">(832) 873-3766</a></p></div>
+      <div class="contact-item"><h4>Email</h4><p><a href="mailto:om.tree.service@gmail.com">om.tree.service@gmail.com</a></p></div>
+      <div class="contact-item"><h4>Location</h4><p>1725 Blalock Rd<br>Houston, TX 77080</p></div>
+    </div>
+    <a href="#" class="call-btn">CALL FOR FREE ESTIMATE</a>
+  </div>
+</section>
+<footer>© 2026 OM Tree Service · Houston, TX · Site by Skystone Digital</footer>
+</body>
+</html>
